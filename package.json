@@ -1,0 +1,19 @@
+{
+  "name": "ts-schema-diff-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency OpenAPI / JSON Schema breaking-change auditor CLI for CI pipelines",
+  "type": "module",
+  "bin": {
+    "schema-diff": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
